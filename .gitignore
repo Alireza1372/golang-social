@@ -1,0 +1,78 @@
+# ========================================
+# Go
+# ========================================
+
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Build output
+bin/
+dist/
+build/
+coverage/
+coverage.out
+
+# Go workspace
+go.work.sum
+
+# Dependency directories (rarely used)
+vendor/
+
+# ========================================
+# Environment
+# ========================================
+
+.env
+.env.*
+!.env.example
+
+# direnv
+.envrc
+
+# ========================================
+# IDEs
+# ========================================
+
+.vscode/
+.idea/
+
+# Vim/Neovim
+*.swp
+*.swo
+*~
+
+# ========================================
+# OS
+# ========================================
+
+.DS_Store
+Thumbs.db
+
+# ========================================
+# Logs
+# ========================================
+
+*.log
+
+docker-compose-final.txt
+
+# ========================================
+# Temporary
+# ========================================
+
+tmp/
+temp/
+
+# ========================================
+# Ignore frontend dependencies only if the
+# frontend doesn't already ignore them.
+# Since ./web has its own .gitignore,
+# nothing is needed here.
+# ========================================
+web/
